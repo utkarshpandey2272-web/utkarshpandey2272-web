@@ -1,38 +1,70 @@
-Hi, I'm UTKARSH PANDEY👨‍💻
+<!-- GTA STYLE HEADER --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:4B0082,100:8A2BE2&height=220&section=header&text=UTKARSH%20PANDEY&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>🎮            WELCOME TO MY DIGITAL WORLD
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:8A2BE2&height=200&section=header&text=WELCOME%20TO%20MY%20PROFILE&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%"/>
-</p><h2 align="center">Hey there! 👋 I'm Utkarsh</h2><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=500&lines=BCA+Student;Aspiring+Software+Engineer;Learning+Web+Development;Building+My+Coding+Journey"/>
-</p>---
+HEY THERE! 👋 I'M UTKARSH
 
-👨‍💻 ABOUT ME
+BCA STUDENT | ASPIRING SOFTWARE ENGINEER
 
-- 🎓 BCA Student
-- 💻 Learning C Programming
-- 🌐 Exploring HTML & CSS
-- 🧠 Interested in Data Structures & Algorithms
-- 🚀 Building projects and improving my skills
+LEVEL UP • CODE • CREATE • REPEAT
 
-⚡ TECH STACK
+<img src="https://komarev.com/ghpvc/?username=utkarshpandey2272-web&style=for-the-badge&color=8A2BE2"/></div>---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,html,css,git,github,vscode"/>
-</p>🚀 MY PROJECTS
+🕶️ ABOUT ME
 
-Project| Description
-🍔 Restaurant Menu| HTML-based restaurant menu
-📝 Online Quiz| HTML-based quiz website
-📚 HTML Practice| My HTML learning programs
+- 🎓 Currently pursuing BCA.
+- 💻 Learning C Programming.
+- 🌐 Exploring HTML & CSS.
+- 🧠 Interested in Data Structures & Algorithms.
+- 🚀 Building real-world projects.
+- 🎯 Working towards becoming a Software Engineer.
 
-📊 GITHUB STATISTICS
+---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=utkarshpandey2272-web&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p><p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshpandey2272-web&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>---
+⚡ MY TECH ARSENAL
 
-<h3 align="center">💜 KEEP LEARNING | KEEP BUILDING | KEEP GROWING 🚀</h3><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:302b63,100:0f0c29&height=100&section=footer"/>
-</p>
+<div align="center"><img src="https://skillicons.dev/icons?i=c,html,css,git,github,vscode"/></div>---
+
+🚀 MY PROJECTS
+
+🍔 01. Restaurant Menu Website
+
+HTML-based restaurant menu with food images.
+
+🎮 02. Online Quiz Website
+
+An online quiz website created using HTML.
+
+💻 03. HTML Practice Projects
+
+Collection of HTML programs and practical exercises.
+
+---
+
+📁 MY REPOSITORIES
+
+Repository| Description
+"HTML-CSS-PRACTICE" (https://github.com/utkarshpandey2272-web/HTML-CSS-PRACTICE)| HTML & CSS Learning
+"C-programming-practice" (https://github.com/utkarshpandey2272-web/C-programming-practice)| C Programming
+"Profile Repository" (https://github.com/utkarshpandey2272-web/utkarshpandey2272-web)| GitHub Profile
+
+---
+
+📊 PLAYER STATISTICS
+
+<div align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=utkarshpandey2272-web&show_icons=true&theme=midnight-purple&hide_border=true"/><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshpandey2272-web&layout=compact&theme=midnight-purple&hide_border=true"/></div>---
+
+🌃 CURRENT MISSION
+
+- [x] Start Learning C Programming
+- [x] Explore HTML
+- [ ] Master CSS
+- [ ] Learn JavaScript
+- [ ] Build Advanced Projects
+- [ ] Become a Software Engineer
+
+---
+
+<div align="center">🔥 KEEP LEARNING. KEEP GROWING.
+
+GAME ON. LEVEL UP. NEVER STOP. 🎮
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4B0082,100:000000&height=120&section=footer"/></div>
