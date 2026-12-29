@@ -41,7 +41,7 @@ Collection of HTML programs and practical exercises.
 
 📁 MY REPOSITORIES
 
-Repository| Description
+Repository| Description<br>
 "HTML-CSS-PRACTICE" (https://github.com/utkarshpandey2272-web/HTML-CSS-PRACTICE)| HTML & CSS Learning
 "C-programming-practice" (https://github.com/utkarshpandey2272-web/C-programming-practice)| C Programming
 "Profile Repository" (https://github.com/utkarshpandey2272-web/utkarshpandey2272-web)| GitHub Profile
