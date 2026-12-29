@@ -1,42 +1,38 @@
-# Hi, I'm Utkarsh Pandey 👋
+Hi, I'm UTKARSH PANDEY👨‍💻
 
-### BCA Student | Aspiring Software Engineer 💻
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:8A2BE2&height=200&section=header&text=WELCOME%20TO%20MY%20PROFILE&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%"/>
+</p><h2 align="center">Hey there! 👋 I'm Utkarsh</h2><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=500&lines=BCA+Student;Aspiring+Software+Engineer;Learning+Web+Development;Building+My+Coding+Journey"/>
+</p>---
 
-Welcome to my GitHub profile!
+👨‍💻 ABOUT ME
 
-## 🚀 About Me
+- 🎓 BCA Student
+- 💻 Learning C Programming
+- 🌐 Exploring HTML & CSS
+- 🧠 Interested in Data Structures & Algorithms
+- 🚀 Building projects and improving my skills
 
-- 🎓 Currently pursuing BCA.
-- 💻 Learning C Programming.
-- 🧠 Exploring Data Structures & Algorithms.
-- 🌐 Learning Web Development.
-- 🎯 Aspiring Software Engineer.
-- 🚀 Interested in building real-world projects.
+⚡ TECH STACK
 
-## 🛠️ Technical Skills
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,html,css,git,github,vscode"/>
+</p>🚀 MY PROJECTS
 
-- **Programming:** C
-- **Web Development:** HTML, CSS
-- **Tools:** VS Code, Git, GitHub
+Project| Description
+🍔 Restaurant Menu| HTML-based restaurant menu
+📝 Online Quiz| HTML-based quiz website
+📚 HTML Practice| My HTML learning programs
 
-## 📚 Currently Learning
+📊 GITHUB STATISTICS
 
-- C Programming
-- Data Structures & Algorithms
-- JavaScript
-- Problem Solving
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=utkarshpandey2272-web&show_icons=true&theme=tokyonight&hide_border=true"/>
+</p><p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshpandey2272-web&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>---
 
-## 🎯 My Goals
-
-- Build practical coding projects.
-- Improve problem-solving skills.
-- Learn Full Stack Development.
-- Become a Software Engineer.
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/utkarshpandey2272-web
-
----
-
-⭐ Thanks for visiting my profile!
+<h3 align="center">💜 KEEP LEARNING | KEEP BUILDING | KEEP GROWING 🚀</h3><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:302b63,100:0f0c29&height=100&section=footer"/>
+</p>
